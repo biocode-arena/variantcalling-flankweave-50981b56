@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "50981b564f6e4c5b32d4a5d4c54f8f55a72438b502168612edffbb45ee0c6ae9",
+  "bench": "variantcalling",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.177.3",
+    "context": "none",
+    "development_id": "20261211T191154605279_variantcalling_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "cc1cc3b8307dcf77f3ff20cd5cac6b9f2532d9476a67a19ab12d83b7bde4366f",
+    "mode": "agent",
+    "model": "gpt-6.3-astra",
+    "prompt_sha256": "345a1be1bf33fc21e6970ba22afaae8d1afb16f034381943d13160e8bc310f74",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "FlankWeave"
+}
